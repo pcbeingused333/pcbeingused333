@@ -2,7 +2,7 @@
 
 **Applied AI engineer** · LLM integrations and agent systems · Python, TypeScript, Go · Remote (UTC−4) · **Available immediately**
 
-I fix the part of AI applications that breaks when LLM providers change: streamed tool calls, token and cost accounting, retired models and parameters that models now reject. Since August 2026 maintainers have merged **2,010 of my pull requests across 455 repositories** (366 of them in projects with more than 10k★, median time to merge about a day), including Microsoft's semantic-kernel, ByteDance's deer-flow, LiteLLM, MLflow, ragflow, Redis, Sentry, Temporal, PostHog, Pydantic's Logfire and deepset's Haystack.
+I fix the part of AI applications that breaks when LLM providers change: streamed tool calls, token and cost accounting, retired models and parameters that models now reject. Since August 2026 maintainers have merged **2,032 of my pull requests across 460 repositories** (369 of them in projects with more than 10k★, median time to merge about a day), including Microsoft's semantic-kernel, ByteDance's deer-flow, LiteLLM, MLflow, ragflow, Redis, Sentry, Temporal, PostHog, Pydantic's Logfire and deepset's Haystack.
 
 I get there with a multi-agent pipeline that I designed and run: scouts find bugs users actually hit, fixers reproduce and fix them with a failing-first test, and an independent reviewer re-runs the test before anything is published. AI involvement is disclosed in every PR, and projects whose policy rejects AI-assisted contributions are skipped.
 
